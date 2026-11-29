@@ -7,10 +7,10 @@
 ### *The Ultimate USSD & M-PESA Automation Assistant for Bingwa & Safaricom Agents*
 
 [![Platform](https://img.shields.io/badge/Platform-Android-green.svg?style=for-the-badge&logo=android)](https://github.com/officialmrlyco/BingwaFlashApp/releases)
-[![Version](https://img.shields.io/badge/Version-v1.4.4%20(Build%2044)-yellow.svg?style=for-the-badge)](https://github.com/officialmrlyco/BingwaFlashApp/releases/download/v44/BingwaFlash_v1.4.4.apk)
+[![Version](https://img.shields.io/badge/Version-v1.4.5%20(Build%2045)-yellow.svg?style=for-the-badge)](https://github.com/officialmrlyco/BingwaFlashApp/releases/download/v45/BingwaFlash_v1.4.5.apk)
 [![Target](https://img.shields.io/badge/For-Safaricom%20%26%20Bingwa%20Agents-red.svg?style=for-the-badge)](https://bingwaflash.co.ke)
 [![Status](https://img.shields.io/badge/Status-Active-brightgreen.svg?style=for-the-badge)]()
-[![Releases](https://img.shields.io/badge/Download-v1.4.4%20APK-blue.svg?style=for-the-badge)](https://github.com/officialmrlyco/BingwaFlashApp/releases/download/v44/BingwaFlash_v1.4.4.apk)
+[![Releases](https://img.shields.io/badge/Download-v1.4.5%20APK-blue.svg?style=for-the-badge)](https://github.com/officialmrlyco/BingwaFlashApp/releases/download/v45/BingwaFlash_v1.4.5.apk)
 
 ---
 
@@ -64,18 +64,24 @@ Managing manual USSD dialing while trying to process hundreds of customer airtim
 ### 📱 7. Multi-SIM & Dual-Standby Support
 - Easily assign specific SIM slots (SIM 1 or SIM 2) for different types of transactions or airtime checks, with full dual-profile / eSIM support.
 
-### 📣 8. Automated SMS Marketer & Shop Loyalty (New in v1.4.4)
-- **Automated SMS Marketer**: 13 intelligent repeat-purchase, win-back, streak, points, and time-of-day strategies powered by a multi-part message bank with thousands of natural variations, daily customer caps (up to 2,000/day), and a dedicated **Stop Offers** screen.
-- **Shop Loyalty (Streaks & Referrals)**: Reward loyal customers automatically with streak milestones, referral bonuses, and interactive SMS commands (`SHOP`, `POINTS`, `STREAKS`, `REF`).
-- **Safaricom Carrier Error Alerts**: Instant Agent Alerts when a customer's SIM is inactive or when Bingwa returns a carrier purchase error.
+### 📣 8. Automated SMS Marketer & Shop Loyalty
+- **Automated SMS Marketer**: Targeted repeat-purchase, win-back, streak, points, time-of-day, and Agent Profile strategies powered by a multi-part message bank with thousands of natural variations, configurable daily customer limits (up to 5,000/day), day-based give-up periods (3–30 days), and a dedicated **Stop Offers** screen.
+- **Shop Loyalty & Custom Offer Triggers**: Reward loyal customers automatically with streak milestones, open referral offer selection, bonus points, custom keyword triggers, and interactive SMS commands (`SHOP`, `POINTS`, `STREAKS`, `REF`).
+- **Agent Alerts & Masking Auto Reply**: Instant Agent Alerts for inactive SIMs, Bingwa errors, unmatched amounts, and pending thresholds, plus full-phonebook masked-payer resolution and Masking Auto Reply.
+
+### 🛠️ 9. Offer Mixer, Native Portal Plans & UI Polish (New in v1.4.5)
+- **Offer Mixer**: Build custom-named multi-offer bundle plans with independent paid offer transactions and Android 7.0+ compatibility.
+- **Native Manage Portal Screen**: Manage total-device Portal group plans (Main + linked phones), independent Linked coverage, and safer error handling right inside the app.
+- **USSD Mapping & Recovery Upgrades**: Redesigned USSD Intelligence / Mapping with step search and Skip/Restore controls, direct 4-action recovery choices (`Queue`, `Skip`, `Mark Done`, `Later`), graceful **Stop** draining, and dedicated **M-PESA Reversal Settings**.
+- **Standardized Popups, Drawers & Save Bars**: Unified floating rounded popups, stable bottom drawers, floating save pills with unsaved-changes prompts, safer signup, and missing token ledger recovery.
 
 ---
 
-## 🆕 Latest Release — v1.4.4 (Build 44)
+## 🆕 Latest Release — v1.4.5 (Build 45)
 
-- **Direct APK Download**: [BingwaFlash_v1.4.4.apk (17.3 MB)](https://github.com/officialmrlyco/BingwaFlashApp/releases/download/v44/BingwaFlash_v1.4.4.apk)
-- **SHA-256 Checksum**: `803ed539574c9dc71c8c7eaa02489f45430f96df0b511df4958f16dcc1be19ec`
-- **File Size**: `18,168,806` bytes (17.3 MB)
+- **Direct APK Download**: [BingwaFlash_v1.4.5.apk (17.5 MB)](https://github.com/officialmrlyco/BingwaFlashApp/releases/download/v45/BingwaFlash_v1.4.5.apk)
+- **SHA-256 Checksum**: `a39cbd904e9255508437a38d8b232ea381863a56be87711005df1790f2e2609f`
+- **File Size**: `18,381,878` bytes (17.5 MB)
 
 ---
 
