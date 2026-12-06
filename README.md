@@ -7,10 +7,10 @@
 ### *The Ultimate USSD & M-PESA Automation Assistant for Bingwa & Safaricom Agents*
 
 [![Platform](https://img.shields.io/badge/Platform-Android-green.svg?style=for-the-badge&logo=android)](https://github.com/officialmrlyco/BingwaFlashApp/releases)
-[![Version](https://img.shields.io/badge/Version-v1.4.5%20(Build%2045)-yellow.svg?style=for-the-badge)](https://github.com/officialmrlyco/BingwaFlashApp/releases/download/v45/BingwaFlash_v1.4.5.apk)
+[![Version](https://img.shields.io/badge/Version-v1.4.6%20(Build%2046)-yellow.svg?style=for-the-badge)](https://github.com/officialmrlyco/BingwaFlashApp/releases/download/v46/BingwaFlash_v1.4.6.apk)
 [![Target](https://img.shields.io/badge/For-Safaricom%20%26%20Bingwa%20Agents-red.svg?style=for-the-badge)](https://bingwaflash.co.ke)
 [![Status](https://img.shields.io/badge/Status-Active-brightgreen.svg?style=for-the-badge)]()
-[![Releases](https://img.shields.io/badge/Download-v1.4.5%20APK-blue.svg?style=for-the-badge)](https://github.com/officialmrlyco/BingwaFlashApp/releases/download/v45/BingwaFlash_v1.4.5.apk)
+[![Releases](https://img.shields.io/badge/Download-v1.4.6%20APK-blue.svg?style=for-the-badge)](https://github.com/officialmrlyco/BingwaFlashApp/releases/download/v46/BingwaFlash_v1.4.6.apk)
 
 ---
 
@@ -69,19 +69,24 @@ Managing manual USSD dialing while trying to process hundreds of customer airtim
 - **Shop Loyalty & Custom Offer Triggers**: Reward loyal customers automatically with streak milestones, open referral offer selection, bonus points, custom keyword triggers, and interactive SMS commands (`SHOP`, `POINTS`, `STREAKS`, `REF`).
 - **Agent Alerts & Masking Auto Reply**: Instant Agent Alerts for inactive SIMs, Bingwa errors, unmatched amounts, and pending thresholds, plus full-phonebook masked-payer resolution and Masking Auto Reply.
 
-### 🛠️ 9. Offer Mixer, Native Portal Plans & UI Polish (New in v1.4.5)
+### 🛠️ 9. Offer Mixer, Native Portal Plans & UI Polish
 - **Offer Mixer**: Build custom-named multi-offer bundle plans with independent paid offer transactions and Android 7.0+ compatibility.
 - **Native Manage Portal Screen**: Manage total-device Portal group plans (Main + linked phones), independent Linked coverage, and safer error handling right inside the app.
 - **USSD Mapping & Recovery Upgrades**: Redesigned USSD Intelligence / Mapping with step search and Skip/Restore controls, direct 4-action recovery choices (`Queue`, `Skip`, `Mark Done`, `Later`), graceful **Stop** draining, and dedicated **M-PESA Reversal Settings**.
 - **Standardized Popups, Drawers & Save Bars**: Unified floating rounded popups, stable bottom drawers, floating save pills with unsaved-changes prompts, safer signup, and missing token ledger recovery.
 
+### 📦 10. Official Offers Catalog, Commission Dashboard & Reversals Refresh (New in v1.4.6)
+- **Official Offers Catalog & Smart Updates**: Browse and install curated official offers, detect catalog updates against linked or exact USSD+price local offers, and update in place while keeping your local settings intact.
+- **Commission Dashboard**: Restored Safaricom weekly/daily SMS commission tracking, Home daily commission totals, and automatic refreshes as reports arrive.
+- **M-PESA Reversals UI Refresh & Diagnostics**: Compact reversal cards with sticky date grouping and live tab counters, USSD Scheduler Save/contact picker fixes, Mapping Failure diagnostic cards on Transaction Details, and unmatched payment / EngageBot reply routing fixes.
+
 ---
 
-## 🆕 Latest Release — v1.4.5 (Build 45)
+## 🆕 Latest Release — v1.4.6 (Build 46)
 
-- **Direct APK Download**: [BingwaFlash_v1.4.5.apk (17.5 MB)](https://github.com/officialmrlyco/BingwaFlashApp/releases/download/v45/BingwaFlash_v1.4.5.apk)
-- **SHA-256 Checksum**: `51ac00ef742025096f5d1d6169ca01d1d7aaf6ebad71a3e3caea981914c966d8`
-- **File Size**: `18,381,878` bytes (17.5 MB)
+- **Direct APK Download**: [BingwaFlash_v1.4.6.apk (17.6 MB)](https://github.com/officialmrlyco/BingwaFlashApp/releases/download/v46/BingwaFlash_v1.4.6.apk)
+- **SHA-256 Checksum**: `493a67b95b849ca424f7773234391902eaf5f1f0dab3addfd42d6ed7feb57417`
+- **File Size**: `18,480,246` bytes (17.6 MB)
 
 ---
 
