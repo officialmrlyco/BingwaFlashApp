@@ -7,10 +7,10 @@
 ### *The Ultimate USSD & M-PESA Automation Assistant for Bingwa & Safaricom Agents*
 
 [![Platform](https://img.shields.io/badge/Platform-Android-green.svg?style=for-the-badge&logo=android)](https://github.com/officialmrlyco/BingwaFlashApp/releases)
-[![Version](https://img.shields.io/badge/Version-v1.4.6%20(Build%2046)-yellow.svg?style=for-the-badge)](https://github.com/officialmrlyco/BingwaFlashApp/releases/download/v46/BingwaFlash_v1.4.6.apk)
+[![Version](https://img.shields.io/badge/Version-v1.4.7%20(Build%2047)-yellow.svg?style=for-the-badge)](https://github.com/officialmrlyco/BingwaFlashApp/releases/download/v47/BingwaFlash_v1.4.7.apk)
 [![Target](https://img.shields.io/badge/For-Safaricom%20%26%20Bingwa%20Agents-red.svg?style=for-the-badge)](https://bingwaflash.co.ke)
 [![Status](https://img.shields.io/badge/Status-Active-brightgreen.svg?style=for-the-badge)]()
-[![Releases](https://img.shields.io/badge/Download-v1.4.6%20APK-blue.svg?style=for-the-badge)](https://github.com/officialmrlyco/BingwaFlashApp/releases/download/v46/BingwaFlash_v1.4.6.apk)
+[![Releases](https://img.shields.io/badge/Download-v1.4.7%20APK-blue.svg?style=for-the-badge)](https://github.com/officialmrlyco/BingwaFlashApp/releases/download/v47/BingwaFlash_v1.4.7.apk)
 
 ---
 
@@ -75,18 +75,25 @@ Managing manual USSD dialing while trying to process hundreds of customer airtim
 - **USSD Mapping & Recovery Upgrades**: Redesigned USSD Intelligence / Mapping with step search and Skip/Restore controls, direct 4-action recovery choices (`Queue`, `Skip`, `Mark Done`, `Later`), graceful **Stop** draining, and dedicated **M-PESA Reversal Settings**.
 - **Standardized Popups, Drawers & Save Bars**: Unified floating rounded popups, stable bottom drawers, floating save pills with unsaved-changes prompts, safer signup, and missing token ledger recovery.
 
-### 📦 10. Official Offers Catalog, Commission Dashboard & Reversals Refresh (New in v1.4.6)
+### 📦 10. Official Offers Catalog, Commission Dashboard & Reversals Refresh
 - **Official Offers Catalog & Smart Updates**: Browse and install curated official offers, detect catalog updates against linked or exact USSD+price local offers, and update in place while keeping your local settings intact.
 - **Commission Dashboard**: Restored Safaricom weekly/daily SMS commission tracking, Home daily commission totals, and automatic refreshes as reports arrive.
 - **M-PESA Reversals UI Refresh & Diagnostics**: Compact reversal cards with sticky date grouping and live tab counters, USSD Scheduler Save/contact picker fixes, Mapping Failure diagnostic cards on Transaction Details, and unmatched payment / EngageBot reply routing fixes.
 
+### 🔐 11. Encrypted Backups, Hold Auto-Queue, SMS Verifier & Lighter APK (New in v1.4.7)
+- **Full Encrypted Account Backup & Root Storage**: Back up your account data on logout into an encrypted `.bfb` file (with optional PIN and expiry window) and restore once on login with automatic 40-transaction cutoff, OEM-safe file picking, tap-to-open `.bfb` pre-checks, and organized `BingwaFlash/` folders (`Backup`, `Logs`, `Offers`, `Clients`).
+- **Configurable Hold Recovery (Ask First vs Auto-Queue)**: Choose per blocker in USSD Settings (`Automation Off`, `Accessibility`, `No Tokens`, `Insufficient Airtime`, `Offer Disabled`) whether held transactions prompt you first or auto-queue safely in the background.
+- **Bingwa Sokoni Repeat Routing & Selectable SMS Verification**: Added per-offer same-day Bingwa Sokoni repeat routing (Engage Bot or Fallback before dialing), retired legacy Alternative USSD, and added `ANY` / `ALL` multi-SMS verification modes with optional per-rule `Any sender` matching.
+- **Marketer Built-In 5–10s SMS Pacing Cooldown**: Added automatic part-weighted 5–10s pacing between outgoing Marketer SMS messages to prevent Android OEM burst confirmation popups.
+- **Catalog Mapping, Offline Automation & Smaller APK**: Added optional Advanced catalog mapping that preserves locally learned steps on unmapped updates, fixed offline Automation re-enable with a saved Agent phone, and optimized R8 shrinking to cut the APK size by ~40% (`17.6 MB` → `10.7 MB`).
+
 ---
 
-## 🆕 Latest Release — v1.4.6 (Build 46)
+## 🆕 Latest Release — v1.4.7 (Build 47)
 
-- **Direct APK Download**: [BingwaFlash_v1.4.6.apk (17.6 MB)](https://github.com/officialmrlyco/BingwaFlashApp/releases/download/v46/BingwaFlash_v1.4.6.apk)
-- **SHA-256 Checksum**: `493a67b95b849ca424f7773234391902eaf5f1f0dab3addfd42d6ed7feb57417`
-- **File Size**: `18,480,246` bytes (17.6 MB)
+- **Direct APK Download**: [BingwaFlash_v1.4.7.apk (10.7 MB)](https://github.com/officialmrlyco/BingwaFlashApp/releases/download/v47/BingwaFlash_v1.4.7.apk)
+- **SHA-256 Checksum**: `a211ede01980ed69586078b254e4b27098ffef4f17ac611f1bddfc23b76e75e6`
+- **File Size**: `11,188,157` bytes (10.7 MB)
 
 ---
 
