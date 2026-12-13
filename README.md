@@ -87,11 +87,11 @@ Managing manual USSD dialing while trying to process hundreds of customer airtim
 - **Marketer Built-In 5–10s SMS Pacing Cooldown**: Added automatic part-weighted 5–10s pacing between outgoing Marketer SMS messages to prevent Android OEM burst confirmation popups.
 - **Catalog Mapping, Offline Automation & Smaller APK**: Added optional Advanced catalog mapping that preserves locally learned steps on unmapped updates, fixed offline Automation re-enable with a saved Agent phone, and optimized R8 shrinking to cut the APK size by ~40% (`17.6 MB` → `10.7 MB`).
 
-### ✨ 12. Liquid Glass UI, Redesigned Statistics & USSD Speed (New in v1.4.8)
-- **Liquid Glass UI & Studio**: Pure black/white canvas with frosted glass cards, traveling lens tabs, smoky spectrum wave automation slider, spectrum bouncy glass checkout, full-screen Liquid Glass Studio, and Classic/Premium theme tiers.
-- **Redesigned Statistics Screen**: Per-offer sales statistics, interactive charts, and period comparisons.
-- **Faster & More Reliable USSD Execution**: Eliminated post-recording PENDING delay before USSD dial start, fixed silent USSD `CLEANUP_PENDING` deadlock and timeout close ping-pong, fixed orphaned `inFlightTxId` queue freezes, and improved Direct fallback and text-field capture.
-- **Client Management & SiteLink Reliability**: Paginated Client Management without KES 0 flash, automatic recovery of corrupted `token_store` time, fixed 60Hz `alreadyTerminalForIntent` loop, and improved SiteLink background order delivery and connectivity.
+### ✨ 12. Liquid Glass Design, Redesigned Statistics & Faster Orders (New in v1.4.8)
+- **New Liquid Glass Design & Studio**: A fresh frosted-glass look with smooth dark and light themes, a glowing automation slider, animated checkout, and a new Liquid Glass Studio to customize your style (Classic or Premium).
+- **Redesigned Statistics Screen**: See how each offer is performing with clear sales breakdowns, interactive charts, and easy period comparisons.
+- **Faster & Smoother USSD Processing**: Orders now start dialing faster with fewer delays, and we fixed issues where the queue could pause or get stuck on busy USSD sessions.
+- **Better Client List & Web Orders**: Faster loading for large client lists with accurate totals, plus smoother background delivery for your web orders.
 
 ---
 
