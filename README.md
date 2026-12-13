@@ -7,10 +7,10 @@
 ### *The Ultimate USSD & M-PESA Automation Assistant for Bingwa & Safaricom Agents*
 
 [![Platform](https://img.shields.io/badge/Platform-Android-green.svg?style=for-the-badge&logo=android)](https://github.com/officialmrlyco/BingwaFlashApp/releases)
-[![Version](https://img.shields.io/badge/Version-v1.4.7%20(Build%2047)-yellow.svg?style=for-the-badge)](https://github.com/officialmrlyco/BingwaFlashApp/releases/download/v47/BingwaFlash_v1.4.7.apk)
+[![Version](https://img.shields.io/badge/Version-v1.4.8%20(Build%2048)-yellow.svg?style=for-the-badge)](https://github.com/officialmrlyco/BingwaFlashApp/releases/download/v48/BingwaFlash_v1.4.8.apk)
 [![Target](https://img.shields.io/badge/For-Safaricom%20%26%20Bingwa%20Agents-red.svg?style=for-the-badge)](https://bingwaflash.co.ke)
 [![Status](https://img.shields.io/badge/Status-Active-brightgreen.svg?style=for-the-badge)]()
-[![Releases](https://img.shields.io/badge/Download-v1.4.7%20APK-blue.svg?style=for-the-badge)](https://github.com/officialmrlyco/BingwaFlashApp/releases/download/v47/BingwaFlash_v1.4.7.apk)
+[![Releases](https://img.shields.io/badge/Download-v1.4.8%20APK-blue.svg?style=for-the-badge)](https://github.com/officialmrlyco/BingwaFlashApp/releases/download/v48/BingwaFlash_v1.4.8.apk)
 
 ---
 
@@ -80,20 +80,26 @@ Managing manual USSD dialing while trying to process hundreds of customer airtim
 - **Commission Dashboard**: Restored Safaricom weekly/daily SMS commission tracking, Home daily commission totals, and automatic refreshes as reports arrive.
 - **M-PESA Reversals UI Refresh & Diagnostics**: Compact reversal cards with sticky date grouping and live tab counters, USSD Scheduler Save/contact picker fixes, Mapping Failure diagnostic cards on Transaction Details, and unmatched payment / EngageBot reply routing fixes.
 
-### 🔐 11. Encrypted Backups, Hold Auto-Queue, SMS Verifier & Lighter APK (New in v1.4.7)
+### 🔐 11. Encrypted Backups, Hold Auto-Queue, SMS Verifier & Lighter APK
 - **Full Encrypted Account Backup & Root Storage**: Back up your account data on logout into an encrypted `.bfb` file (with optional PIN and expiry window) and restore once on login with automatic 40-transaction cutoff, OEM-safe file picking, tap-to-open `.bfb` pre-checks, and organized `BingwaFlash/` folders (`Backup`, `Logs`, `Offers`, `Clients`).
 - **Configurable Hold Recovery (Ask First vs Auto-Queue)**: Choose per blocker in USSD Settings (`Automation Off`, `Accessibility`, `No Tokens`, `Insufficient Airtime`, `Offer Disabled`) whether held transactions prompt you first or auto-queue safely in the background.
 - **Bingwa Sokoni Repeat Routing & Selectable SMS Verification**: Added per-offer same-day Bingwa Sokoni repeat routing (Engage Bot or Fallback before dialing), retired legacy Alternative USSD, and added `ANY` / `ALL` multi-SMS verification modes with optional per-rule `Any sender` matching.
 - **Marketer Built-In 5–10s SMS Pacing Cooldown**: Added automatic part-weighted 5–10s pacing between outgoing Marketer SMS messages to prevent Android OEM burst confirmation popups.
 - **Catalog Mapping, Offline Automation & Smaller APK**: Added optional Advanced catalog mapping that preserves locally learned steps on unmapped updates, fixed offline Automation re-enable with a saved Agent phone, and optimized R8 shrinking to cut the APK size by ~40% (`17.6 MB` → `10.7 MB`).
 
+### ✨ 12. Liquid Glass UI, Redesigned Statistics & USSD Speed (New in v1.4.8)
+- **Liquid Glass UI & Studio**: Pure black/white canvas with frosted glass cards, traveling lens tabs, smoky spectrum wave automation slider, spectrum bouncy glass checkout, full-screen Liquid Glass Studio, and Classic/Premium theme tiers.
+- **Redesigned Statistics Screen**: Per-offer sales statistics, interactive charts, and period comparisons.
+- **Faster & More Reliable USSD Execution**: Eliminated post-recording PENDING delay before USSD dial start, fixed silent USSD `CLEANUP_PENDING` deadlock and timeout close ping-pong, fixed orphaned `inFlightTxId` queue freezes, and improved Direct fallback and text-field capture.
+- **Client Management & SiteLink Reliability**: Paginated Client Management without KES 0 flash, automatic recovery of corrupted `token_store` time, fixed 60Hz `alreadyTerminalForIntent` loop, and improved SiteLink background order delivery and connectivity.
+
 ---
 
-## 🆕 Latest Release — v1.4.7 (Build 47)
+## 🆕 Latest Release — v1.4.8 (Build 48)
 
-- **Direct APK Download**: [BingwaFlash_v1.4.7.apk (10.7 MB)](https://github.com/officialmrlyco/BingwaFlashApp/releases/download/v47/BingwaFlash_v1.4.7.apk)
-- **SHA-256 Checksum**: `a211ede01980ed69586078b254e4b27098ffef4f17ac611f1bddfc23b76e75e6`
-- **File Size**: `11,188,157` bytes (10.7 MB)
+- **Direct APK Download**: [BingwaFlash_v1.4.8.apk (11.1 MB)](https://github.com/officialmrlyco/BingwaFlashApp/releases/download/v48/BingwaFlash_v1.4.8.apk)
+- **SHA-256 Checksum**: `1071f91d58b4f38d3430a8cb43647d654d8e51a27e4c29724f4f10ed3ac2f41d`
+- **File Size**: `11,647,279` bytes (11.1 MB)
 
 ---
 
