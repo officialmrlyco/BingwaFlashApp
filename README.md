@@ -98,7 +98,7 @@ Managing manual USSD dialing while trying to process hundreds of customer airtim
 ## 🆕 Latest Release — v1.4.8 (Build 48)
 
 - **Direct APK Download**: [BingwaFlash_v1.4.8.apk (11.1 MB)](https://github.com/officialmrlyco/BingwaFlashApp/releases/download/v48/BingwaFlash_v1.4.8.apk)
-- **SHA-256 Checksum**: `1071f91d58b4f38d3430a8cb43647d654d8e51a27e4c29724f4f10ed3ac2f41d`
+- **SHA-256 Checksum**: `45769b58ec8fd11b40e78dbda3774834dea17c83ca14783e46818421383726fd`
 - **File Size**: `11,647,279` bytes (11.1 MB)
 
 ---
